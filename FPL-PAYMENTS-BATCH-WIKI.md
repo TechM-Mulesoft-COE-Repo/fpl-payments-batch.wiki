@@ -1,4 +1,4 @@
-### description: 
+### Description: 
 Nightly payment batch file sent by vendor, IPAAS will pick it up, process it, identify the billing engine by customer number and call respective API to post payment to the billing engine.
 
 ### Flow's:
